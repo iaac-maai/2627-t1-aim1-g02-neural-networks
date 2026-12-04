@@ -20,7 +20,7 @@ metrics:
 
 This model estimates the **sale price of a house in King County (Washington, USA, including Seattle)** from 13 facts about the building and its location (floor area, rooms, floors, grade, condition, age, renovation, latitude/longitude and ZIP code). It is meant for **architects, developers, buyers and real-estate professionals who want a quick first estimate**, for example to compare design options for a plot in a feasibility study, **before** a professional valuation. It is a small **multilayer perceptron** (82 inputs → 64 → 32 → 1, ReLU, 7,425 parameters), trained from scratch with PyTorch on 2014–2015 sales, that predicts `log10(price)`. On the test set it is typically **12.6% off** the true price (R² = 0.877 on log10(price)). It comes close to our Day 2 gradient boosting model but does **not** beat it (12.2%, R² = 0.886). It was built as a course assignment for AI Methods I (IAAC MaAI 2026/27).
 
-- **GitHub repository (full pipeline):** https://github.com/iaac-maai/2-day4-assignment
+- **GitHub repository (full pipeline):** https://github.com/iaac-maai/2627-t1-aim1-g02-neural-networks
 - **Team:** Karthikeyan Saravanan, Emmanuel Marquez, Bars Babila, Samiha Abeda Nur
 
 ## Model at a glance
@@ -87,7 +87,7 @@ The columns must be given **in this order**: `bedrooms, bathrooms, sqft_living, 
 
 | | |
 |---|---|
-| **Dataset** | House Sales in King County, USA, as cleaned in our [Day 1 / Day 2 repository](https://github.com/iaac-maai/2-day2-assignment) |
+| **Dataset** | House Sales in King County, USA, as cleaned in our [Day 1 / Day 2 repository](https://github.com/iaac-maai/2627-t1-aim1-g02-supervised-learning) |
 | **Source** | [Kaggle: harlfoxem/housesalesprediction](https://www.kaggle.com/datasets/harlfoxem/housesalesprediction) |
 | **Licence** | CC0 1.0 (public domain) |
 | **Size** | 20,703 sales (one row = one sale): train 13,244 / validation 3,312 / test 4,147 |
@@ -193,7 +193,7 @@ This prints `Screening estimate: 504,490 USD (2014-2015 prices, typically ±12.6
 
 ## Reproducibility
 
-The full pipeline is in the GitHub repository: https://github.com/iaac-maai/2-day4-assignment. Run `notebook/neural_network.ipynb` (from the `notebook/` folder) with the packages pinned in `requirements.txt`; the cleaned data is downloaded automatically. Sections 7 and 8 of the notebook save, reload and apply this model.
+The full pipeline is in the GitHub repository: https://github.com/iaac-maai/2627-t1-aim1-g02-neural-networks. Run `notebook/neural_network.ipynb` (from the `notebook/` folder) with the packages pinned in `requirements.txt`; the cleaned data is downloaded automatically. Sections 7 and 8 of the notebook save, reload and apply this model.
 
 ## AI usage disclosure
 
