@@ -20,7 +20,7 @@ The question of this project: **does a neural network beat our Day 2 gradient bo
 | | |
 |---|---|
 | **Name** | House Sales in King County, USA |
-| **Source** | [Kaggle: harlfoxem/housesalesprediction](https://www.kaggle.com/datasets/harlfoxem/housesalesprediction), cleaned in our [Day 1 / Day 2 repository](https://github.com/iaac-maai/2-day2-assignment) |
+| **Source** | [Kaggle: harlfoxem/housesalesprediction](https://www.kaggle.com/datasets/harlfoxem/housesalesprediction), cleaned in our [Day 1 / Day 2 repository](https://github.com/iaac-maai/2627-t1-aim1-g02-supervised-learning) |
 | **Coverage** | Sales of houses in King County, May 2014 to May 2015 |
 | **Size** | 20,703 sales (one row = one sale), 13 input columns; train 13,244 / validation 3,312 / test 4,147 |
 | **Target** | `log10(price)` (price in USD), as on Day 2 |
